@@ -1,0 +1,57 @@
+# DNS, HTTP and HTTPS
+
+## Definition
+
+DNS (Domain Name System) converts domain names into IP addresses.
+
+HTTP (HyperText Transfer Protocol) is used for communication between a browser and a web server.
+
+HTTPS (HyperText Transfer Protocol Secure) is the secure version of HTTP that uses SSL/TLS encryption.
+
+## Why Used?
+
+* DNS helps users access websites using names instead of IP addresses.
+* HTTP transfers web data between client and server.
+* HTTPS protects data during transmission.
+
+## Security Risk
+
+* DNS spoofing can redirect users to malicious websites.
+* HTTP transmits data in plain text and can be intercepted.
+* Weak HTTPS configurations can expose sensitive information.
+
+## Example
+
+DNS:
+
+google.com → 142.250.x.x
+
+HTTP:
+
+http://example.com
+
+HTTPS:
+
+https://example.com
+
+## Why Important in VAPT?
+
+A VAPT tester must understand how websites communicate, how domains resolve to IP addresses, and why secure communication is important.
+
+## Interview Answer
+
+DNS converts domain names into IP addresses. HTTP is used for web communication, while HTTPS secures that communication using SSL/TLS encryption.
+
+## Real World Example
+
+When a user enters google.com in a browser, DNS converts the domain into an IP address. The browser then connects to Google's server using HTTPS to securely exchange data.
+
+## Key Points
+
+* DNS Resolution
+* Domain to IP Conversion
+* HTTP
+* HTTPS
+* SSL/TLS
+* Secure Communication
+* Browser and Server Communication
