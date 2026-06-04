@@ -1,0 +1,68 @@
+# Client Side, Server Side, Cookies and Sessions
+
+## Sub Topics
+
+* Client Side
+* Server Side
+* Cookies
+* Sessions
+* Session ID
+* Authentication
+* Session Management
+
+## Definition
+
+Client Side refers to activities performed in the user's browser.
+
+Server Side refers to activities performed on the web server.
+
+Cookies are small pieces of data stored in the user's browser.
+
+Sessions are server-side mechanisms used to track authenticated users.
+
+## Why Used?
+
+* Client Side improves user experience.
+* Server Side processes business logic and stores sensitive data.
+* Cookies maintain user information.
+* Sessions help identify logged-in users.
+
+## Security Risk
+
+* Client-side data can be manipulated.
+* Session hijacking may allow unauthorized access.
+* Insecure cookies may expose user information.
+
+## Example
+
+User Login:
+
+Browser → Server
+
+Server creates Session ID
+
+Session ID stored in Cookie
+
+Browser sends Cookie with future requests.
+
+## Why Important in VAPT?
+
+A VAPT tester checks how authentication is maintained, whether cookies are secure, and whether sessions can be hijacked or manipulated.
+
+## Interview Answer
+
+Client Side operations occur in the browser, while Server Side operations occur on the server. Cookies store small pieces of information in the browser, and sessions help identify authenticated users.
+
+## Real World Example
+
+After logging into a website, a session ID is generated and stored in a cookie. Every request sends that cookie to the server, allowing the user to remain logged in.
+
+## Key Points
+
+* Client Side
+* Server Side
+* Cookies
+* Sessions
+* Session ID
+* Authentication
+* Session Management
