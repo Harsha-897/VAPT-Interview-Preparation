@@ -1,0 +1,43 @@
+# Networking Basics
+
+## Definition
+
+Networking is the communication between devices to exchange data and resources over a network.
+
+## Why Used?
+
+Networking enables computers, servers, mobile devices, and applications to communicate with each other.
+
+## Security Risk
+
+Improperly secured networks can lead to unauthorized access, data leakage, malware infections, and cyber attacks.
+
+## Example
+
+When a user opens a website:
+
+PC → Router → Internet → Web Server
+
+The request travels through the network and the server sends a response back.
+
+## Why Important in VAPT?
+
+A VAPT tester must understand how systems communicate, identify open ports, discover running services, and analyze network exposure.
+
+## Interview Answer
+
+Networking is the process of communication between devices using protocols such as TCP/IP to exchange information over a network.
+
+#Real World Example
+
+When a user visits google.com, DNS converts the domain name into an IP address and the browser communicates with Google's server through the network.
+
+## Key Points
+
+* IP Address
+* DNS
+* TCP/IP
+* Ports
+* Protocols
+* Client and Server Communication
+* Network Security
