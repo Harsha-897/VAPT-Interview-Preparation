@@ -1,0 +1,8 @@
+GET - Retrieve data from the server.
+POST - Send data to the server to create a new resource.
+PUT - Replace an existing resource completely
+DELETE - Delete an existing resource.
+PATCH - Update only specific fields of a resource.
+HEAD - Retrieve only the response headers, not the body.
+OPTIONS - Shows which HTTP methods are allowed for a resource
+HTTP Status Codes (200, 301, 302, 400, 401, 403, 404, 500)
